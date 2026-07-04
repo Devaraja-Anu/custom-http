@@ -1,0 +1,5 @@
+This is some basic text message that we will use to guage 
+the effectiveness of this whole process. This is just some 
+lorem ipsum placeholder so what the text says does not actually
+matter here. Just that the text itself is here for us to eventually
+use is what really matters.
